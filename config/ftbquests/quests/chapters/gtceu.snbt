@@ -1,0 +1,1656 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "square"
+	filename: "gtceu"
+	group: ""
+	icon: {
+		Count: 1
+		id: "gtceu:iron_wrench"
+		tag: {
+			Damage: 0
+			GT.Tool: {
+				Damage: 0
+			}
+		}
+	}
+	id: "2F8B0AFE317363C9"
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"Эта сборка — своего рода путеводитель по &b&lGregtech: Community Edition Unofficial Modern&r&r (известному как &aGTCEu Modern&r или &aCEu Modern&r). Это продолжение &aGTCE&r, который, в свою очередь, является ответвлением GregTech."
+				""
+				"Новый контент был добавлен на каждый уровень развития, вплоть до &3запредельного напряжения (UV)&r, а также появилось немало &dулучшений для комфортной игры&r."
+				""
+				"&aCEu Modern&r обновляет мод до &eактуальных версий&r Майнкрафта &o(на момент написания этого текста)&r. Вы можете открыть книгу квестов, нажав &6F4&r (клавиша по умолчанию), но не стесняйтесь изменить её, если вам неудобно."
+				"{@pagebreak}"
+				"Это &2«чистая» &lтехническая&r&2 сборка&r, сосредоточенная на GregTech и его развитии. Вы не найдёте &6места лучше&r, чтобы изучить этот мод и все его возможности!"
+				""
+				"Книга квестов, которую вы сейчас читаете, &eнаполнена информацией&r, чтобы провести вас через всю сборку, так что заглядывайте в неё, если заблудитесь. Мы писали её как для &dопытных ветеранов&r, так и для &bновичков&r."
+			]
+			icon: "kubejs:greg_icon"
+			id: "25289F9E8AE01C29"
+			rewards: [{
+				auto: "invisible"
+				icon: "minecraft:cooked_beef"
+				id: "6FD85EC9BD99C866"
+				item: "gtceu:sus_record"
+				title: "Стейк"
+				type: "item"
+			}]
+			shape: "rsquare"
+			size: 1.2d
+			subtitle: "Надеемся, вам у нас понравится"
+			tasks: [{
+				id: "6C1F570DB9013DE7"
+				title: "Приветствие!"
+				type: "checkmark"
+			}]
+			title: "Добро пожаловать в GregTech CEu!"
+			x: -0.75d
+			y: -1.5d
+		}
+		{
+			dependencies: ["25289F9E8AE01C29"]
+			description: [
+				"Если вы знакомы с GregTech, то наверняка знаете о его &cмногочисленных усложнениях&r стандартных рецептов. &bGTCEu&r не даст вам спуску — взгляните хотя бы на рецепты &eвёдер&r или &eбумаги&r. Однако на раннем этапе мы немного ослабим это безумие: из 1 бревна вы получите 4 доски. &aЛикуйте!&r"
+				""
+				"&o&8«Моё приключение начинается с добычи дерева голыми руками?! Хм, а я-то думал, GregTech должен был всё перевернуть с ног на голову...»&r"
+			]
+			icon: "minecraft:oak_log"
+			id: "0EAF2C5B5EB755C5"
+			shape: "square"
+			size: 0.75d
+			subtitle: "Начните своё прохождение как обычно"
+			tasks: [
+				{
+					count: 6L
+					id: "34F2867EAF0914BF"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "minecraft:logs"
+						}
+					}
+					match_nbt: false
+					title: "Любые брёвна"
+					type: "item"
+				}
+				{
+					id: "22B6D3C1033D47DA"
+					item: "minecraft:crafting_table"
+					type: "item"
+				}
+			]
+			title: "Начало всех начал"
+			x: -0.75d
+			y: -3.0d
+		}
+		{
+			dependencies: ["0EAF2C5B5EB755C5"]
+			description: [
+				"Вот &6удобный&r список ресурсов, которые понадобятся вам в больших количествах на раннем этапе. Соберите больше, чем мы просим в этом квесте, — они закончатся раньше, чем вы успеете опомниться. В &aGregTech&r всегда полезно запасаться впрок."
+				""
+				"Мы настоятельно советуем вам &eвзяться за этот квест в первую очередь&r, чтобы получить &bнаграду&r. Так вы сможете немного продвинуться по основной (читай: &oинтересной&r) ветке развития, &4&lПРЕЖДЕ ЧЕМ&r придётся отправляться в шахту."
+				""
+				"Восемь печек могут показаться &cизлишеством&r, если вы новичок в &aGregTech&r, но поверьте нам... их много не бывает."
+			]
+			icon: "minecraft:sugar_cane"
+			id: "0436F7B60BDEB091"
+			rewards: [{
+				count: 24
+				id: "2D2C971E9E651C2C"
+				item: "minecraft:iron_ingot"
+				type: "item"
+			}]
+			shape: "rsquare"
+			size: 0.66d
+			subtitle: "Соберите немного ресурсов!"
+			tasks: [
+				{
+					count: 4L
+					id: "37DD7A28A3A7CB26"
+					item: "minecraft:sugar_cane"
+					type: "item"
+				}
+				{
+					count: 32L
+					id: "0F60FE32A8F7720E"
+					item: "minecraft:sand"
+					type: "item"
+				}
+				{
+					count: 32L
+					id: "23A44568A9FAACA2"
+					item: "minecraft:clay_ball"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "00328CEF98F57407"
+					item: "gtceu:rubber_sapling"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "1C05A84175DBD3A9"
+					item: "minecraft:furnace"
+					type: "item"
+				}
+			]
+			title: "Что нужно для развития?"
+			x: -0.75d
+			y: -4.5d
+		}
+		{
+			dependencies: ["0EAF2C5B5EB755C5"]
+			description: [
+				"Генерация руды в &2GregTech&r сильно отличается от ванильного или обычного модифицированного Майнкрафта. Все руды появляются в &6огромных жилах&r, которые могут содержать &dсотни&o&r рудных блоков."
+				""
+				"Теперь в GTCEu встроена функция &dвизуальной геологоразведки&r, которая отмечает найденные жилы на вашей карте. &9Щёлкните правой кнопкой мыши&r по рудному блоку в жиле или по камню на поверхности, чтобы добавить её на карту. Вы можете переключать отображение рудных жил в левом нижнем углу полноэкранной карты."
+				"{@pagebreak}"
+				"Все тонкости генерации руды объясняются во вкладке «Советы и хитрости», но вот что вам нужно знать:"
+				""
+				"&9-&r Рудные жилы генерируются по &4сетке&r. Каждая жила &9расположена на расстоянии (примерно) 3 чанков&r от другой по сторонам света."
+				""
+				"&9-&r Хорошая практика — ставить &dметки&r (по умолчанию &4N&r) для каждой найденной жилы и подписывать их тип. Возможно, вам придётся возвращаться к жиле несколько раз."
+			]
+			icon: "gtceu:cobaltite_ore"
+			id: "0C690272ED4FB1C3"
+			shape: "rsquare"
+			size: 0.66d
+			subtitle: "Скорее генерация СКУКИ!"
+			tasks: [{
+				id: "3FA401CACE8BBE5D"
+				title: "Ого, руды звучат так увлекательно."
+				type: "checkmark"
+			}]
+			title: "Генерация руды"
+			x: -2.25d
+			y: -3.0d
+		}
+		{
+			dependencies: ["0EAF2C5B5EB755C5"]
+			description: [
+				"Вы знали, что в &aGregTech&r есть свой набор инструментов? Если нет, то вы будете приятно удивлены, узнав, что они &6&lпревосходят&r свои ванильные аналоги."
+				""
+				"Возьмём, к примеру, топор из GregTech. Если вы срубите им одно бревно в дереве, он свалит для вас &2всё дерево&r целиком. Берегись!"
+				""
+				"Постоянная «лесозаготовка» съест &9прочность&r вашего топора за считаные секунды, поэтому стоит сделать топор из &eболее прочного материала&r, например, из &bалмаза&r. Только будьте осторожны и не скрафтите ванильный алмазный топор."
+				""
+				"В качестве награды возьмите эти &2саженцы ели&r и вырастите из них большие деревья. В ближайшем будущем вам предстоит много плавить, и доски послужат вам &dэффективным&r источником топлива!"
+			]
+			icon: {
+				Count: 1
+				id: "gtceu:steel_axe"
+				tag: {
+					Damage: 0
+					GT.Tool: {
+						Damage: 0
+					}
+				}
+			}
+			id: "13354F24F80F65FB"
+			rewards: [{
+				count: 8
+				id: "60E07F9D0763E8E1"
+				item: "minecraft:spruce_sapling"
+				type: "item"
+			}]
+			shape: "rsquare"
+			size: 0.66d
+			subtitle: " "
+			tasks: [{
+				id: "3880A08A72884627"
+				item: {
+					Count: 1
+					id: "itemfilters:or"
+					tag: {
+						items: [
+							{
+								Count: 1b
+								id: "gtceu:aluminium_axe"
+								tag: {
+									DisallowContainerItem: 0b
+									GT.Behaviours: {
+										DisableShields: 1b
+										TreeFelling: 1b
+									}
+									GT.Tool: {
+										Damage: 0
+										HarvestLevel: 2
+										MaxDamage: 767
+										ToolSpeed: 8.0f
+									}
+									HideFlags: 2
+								}
+							}
+							{
+								Count: 1b
+								id: "gtceu:vanadium_steel_axe"
+								tag: {
+									DisallowContainerItem: 0b
+									GT.Behaviours: {
+										DisableShields: 1b
+										TreeFelling: 1b
+									}
+									GT.Tool: {
+										Damage: 0
+										HarvestLevel: 3
+										MaxDamage: 1535
+										ToolSpeed: 5.0f
+									}
+									HideFlags: 2
+								}
+							}
+							{
+								Count: 1b
+								id: "gtceu:naquadah_alloy_axe"
+								tag: {
+									DisallowContainerItem: 0b
+									GT.Behaviours: {
+										DisableShields: 1b
+										RelocateMinedBlocks: 1b
+										TreeFelling: 1b
+									}
+									GT.Tool: {
+										Damage: 0
+										HarvestLevel: 5
+										MaxDamage: 3071
+										ToolSpeed: 42.0f
+									}
+									HideFlags: 2
+								}
+							}
+							{
+								Count: 1b
+								id: "gtceu:flint_axe"
+								tag: {
+									DisallowContainerItem: 0b
+									GT.Behaviours: {
+										DisableShields: 1b
+										TreeFelling: 1b
+									}
+									GT.Tool: {
+										Damage: 0
+										HarvestLevel: 2
+										MaxDamage: 63
+										ToolSpeed: 3.5f
+									}
+									HideFlags: 2
+								}
+							}
+							{
+								Count: 1b
+								id: "gtceu:red_steel_axe"
+								tag: {
+									DisallowContainerItem: 0b
+									GT.Behaviours: {
+										DisableShields: 1b
+										TreeFelling: 1b
+									}
+									GT.Tool: {
+										Damage: 0
+										HarvestLevel: 3
+										MaxDamage: 2559
+										ToolSpeed: 9.0f
+									}
+									HideFlags: 2
+								}
+							}
+							{
+								Count: 1b
+								id: "gtceu:blue_steel_axe"
+								tag: {
+									DisallowContainerItem: 0b
+									GT.Behaviours: {
+										DisableShields: 1b
+										TreeFelling: 1b
+									}
+									GT.Tool: {
+										Damage: 0
+										HarvestLevel: 3
+										MaxDamage: 1023
+										ToolSpeed: 17.0f
+									}
+									HideFlags: 2
+								}
+							}
+							{
+								Count: 1b
+								id: "gtceu:rose_gold_axe"
+								tag: {
+									DisallowContainerItem: 0b
+									Enchantments: [{
+										id: "minecraft:fortune"
+										lvl: 2s
+									}]
+									GT.Behaviours: {
+										DisableShields: 1b
+										TreeFelling: 1b
+									}
+									GT.Tool: {
+										Damage: 0
+										HarvestLevel: 2
+										MaxDamage: 767
+										ToolSpeed: 14.0f
+									}
+									HideFlags: 2
+								}
+							}
+							{
+								Count: 1b
+								id: "gtceu:hsse_axe"
+								tag: {
+									DisallowContainerItem: 0b
+									GT.Behaviours: {
+										DisableShields: 1b
+										TreeFelling: 1b
+									}
+									GT.Tool: {
+										Damage: 0
+										HarvestLevel: 4
+										MaxDamage: 3071
+										ToolSpeed: 7.0f
+									}
+									HideFlags: 2
+								}
+							}
+							{
+								Count: 1b
+								id: "gtceu:iron_axe"
+								tag: {
+									DisallowContainerItem: 0b
+									GT.Behaviours: {
+										DisableShields: 1b
+										TreeFelling: 1b
+									}
+									GT.Tool: {
+										Damage: 0
+										HarvestLevel: 2
+										MaxDamage: 255
+										ToolSpeed: 4.0f
+									}
+									HideFlags: 2
+								}
+							}
+							{
+								Count: 1b
+								id: "gtceu:titanium_axe"
+								tag: {
+									DisallowContainerItem: 0b
+									GT.Behaviours: {
+										DisableShields: 1b
+										TreeFelling: 1b
+									}
+									GT.Tool: {
+										Damage: 0
+										HarvestLevel: 3
+										MaxDamage: 1535
+										ToolSpeed: 10.0f
+									}
+									HideFlags: 2
+								}
+							}
+							{
+								Count: 1b
+								id: "gtceu:neutronium_axe"
+								tag: {
+									DisallowContainerItem: 0b
+									GT.Behaviours: {
+										DisableShields: 1b
+										RelocateMinedBlocks: 1b
+										TreeFelling: 1b
+									}
+									GT.Tool: {
+										Damage: 0
+										HarvestLevel: 6
+										MaxDamage: 65534
+										ToolSpeed: 182.0f
+									}
+									HideFlags: 2
+									Unbreakable: 1b
+								}
+							}
+							{
+								Count: 1b
+								id: "gtceu:duranium_axe"
+								tag: {
+									DisallowContainerItem: 0b
+									GT.Behaviours: {
+										DisableShields: 1b
+										RelocateMinedBlocks: 1b
+										TreeFelling: 1b
+									}
+									GT.Tool: {
+										Damage: 0
+										HarvestLevel: 5
+										MaxDamage: 8191
+										ToolSpeed: 16.0f
+									}
+									HideFlags: 2
+								}
+							}
+							{
+								Count: 1b
+								id: "gtceu:bronze_axe"
+								tag: {
+									DisallowContainerItem: 0b
+									GT.Behaviours: {
+										DisableShields: 1b
+										TreeFelling: 1b
+									}
+									GT.Tool: {
+										Damage: 0
+										HarvestLevel: 2
+										MaxDamage: 191
+										ToolSpeed: 5.0f
+									}
+									HideFlags: 2
+								}
+							}
+							{
+								Count: 1b
+								id: "gtceu:invar_axe"
+								tag: {
+									DisallowContainerItem: 0b
+									Enchantments: [
+										{
+											id: "minecraft:efficiency"
+											lvl: 1s
+										}
+										{
+											id: "minecraft:bane_of_arthropods"
+											lvl: 3s
+										}
+									]
+									GT.Behaviours: {
+										DisableShields: 1b
+										TreeFelling: 1b
+									}
+									GT.Tool: {
+										Damage: 0
+										HarvestLevel: 2
+										MaxDamage: 383
+										ToolSpeed: 6.0f
+									}
+									HideFlags: 2
+								}
+							}
+							{
+								Count: 1b
+								id: "gtceu:sterling_silver_axe"
+								tag: {
+									DisallowContainerItem: 0b
+									Enchantments: [{
+										id: "minecraft:smite"
+										lvl: 3s
+									}]
+									GT.Behaviours: {
+										DisableShields: 1b
+										TreeFelling: 1b
+									}
+									GT.Tool: {
+										Damage: 0
+										HarvestLevel: 2
+										MaxDamage: 767
+										ToolSpeed: 5.0f
+									}
+									HideFlags: 2
+								}
+							}
+							{
+								Count: 1b
+								id: "gtceu:cobalt_brass_axe"
+								tag: {
+									DisallowContainerItem: 0b
+									GT.Behaviours: {
+										DisableShields: 1b
+										TreeFelling: 1b
+									}
+									GT.Tool: {
+										Damage: 0
+										HarvestLevel: 2
+										MaxDamage: 1023
+										ToolSpeed: 4.5f
+									}
+									HideFlags: 2
+								}
+							}
+							{
+								Count: 1b
+								id: "gtceu:tungsten_steel_axe"
+								tag: {
+									DisallowContainerItem: 0b
+									GT.Behaviours: {
+										DisableShields: 1b
+										TreeFelling: 1b
+									}
+									GT.Tool: {
+										Damage: 0
+										HarvestLevel: 4
+										MaxDamage: 2047
+										ToolSpeed: 11.0f
+									}
+									HideFlags: 2
+								}
+							}
+							{
+								Count: 1b
+								id: "gtceu:damascus_steel_axe"
+								tag: {
+									DisallowContainerItem: 0b
+									Enchantments: [{
+										id: "minecraft:fortune"
+										lvl: 3s
+									}]
+									GT.Behaviours: {
+										DisableShields: 1b
+										TreeFelling: 1b
+									}
+									GT.Tool: {
+										Damage: 0
+										HarvestLevel: 3
+										MaxDamage: 1023
+										ToolSpeed: 8.0f
+									}
+									HideFlags: 2
+								}
+							}
+							{
+								Count: 1b
+								id: "gtceu:tungsten_carbide_axe"
+								tag: {
+									DisallowContainerItem: 0b
+									GT.Behaviours: {
+										DisableShields: 1b
+										TreeFelling: 1b
+									}
+									GT.Tool: {
+										Damage: 0
+										HarvestLevel: 4
+										MaxDamage: 1023
+										ToolSpeed: 62.0f
+									}
+									HideFlags: 2
+								}
+							}
+							{
+								Count: 1b
+								id: "gtceu:wrought_iron_axe"
+								tag: {
+									DisallowContainerItem: 0b
+									GT.Behaviours: {
+										DisableShields: 1b
+										TreeFelling: 1b
+									}
+									GT.Tool: {
+										Damage: 0
+										HarvestLevel: 2
+										MaxDamage: 383
+										ToolSpeed: 4.0f
+									}
+									HideFlags: 2
+								}
+							}
+							{
+								Count: 1b
+								id: "gtceu:ultimet_axe"
+								tag: {
+									DisallowContainerItem: 0b
+									GT.Behaviours: {
+										DisableShields: 1b
+										TreeFelling: 1b
+									}
+									GT.Tool: {
+										Damage: 0
+										HarvestLevel: 4
+										MaxDamage: 2047
+										ToolSpeed: 12.0f
+									}
+									HideFlags: 2
+								}
+							}
+							{
+								Count: 1b
+								id: "gtceu:steel_axe"
+								tag: {
+									DisallowContainerItem: 0b
+									GT.Behaviours: {
+										DisableShields: 1b
+										TreeFelling: 1b
+									}
+									GT.Tool: {
+										Damage: 0
+										HarvestLevel: 3
+										MaxDamage: 511
+										ToolSpeed: 7.0f
+									}
+									HideFlags: 2
+								}
+							}
+							{
+								Count: 1b
+								id: "gtceu:stainless_steel_axe"
+								tag: {
+									DisallowContainerItem: 0b
+									GT.Behaviours: {
+										DisableShields: 1b
+										TreeFelling: 1b
+									}
+									GT.Tool: {
+										Damage: 0
+										HarvestLevel: 3
+										MaxDamage: 1023
+										ToolSpeed: 9.0f
+									}
+									HideFlags: 2
+								}
+							}
+							{
+								Count: 1b
+								id: "gtceu:diamond_axe"
+								tag: {
+									DisallowContainerItem: 0b
+									GT.Behaviours: {
+										DisableShields: 1b
+										TreeFelling: 1b
+									}
+									GT.Tool: {
+										Damage: 0
+										HarvestLevel: 3
+										MaxDamage: 767
+										ToolSpeed: 8.0f
+									}
+									HideFlags: 2
+								}
+							}
+						]
+					}
+				}
+				title: "Возьмите любой топор дровосека!"
+				type: "item"
+			}]
+			title: "Лесоповал"
+			x: -2.25d
+			y: -4.5d
+		}
+		{
+			dependencies: ["36DD94945D5B4A80"]
+			dependency_requirement: "one_completed"
+			description: [
+				"Кованое железо имеет очень низкое содержание углерода, но этого достаточно, чтобы сделать его &bпрочнее&r обычного железа."
+				""
+				"Инструменты из &aGregTech&r, сделанные из кованого железа, на &650% прочнее&r своих железных собратьев. Возможно, вам стоит использовать кованое железо, пока вы не откроете &2что-нибудь получше&r."
+				""
+				"Чтобы получить кованое железо, можно &6переплавить&r железные самородки в самородки кованого железа, а затем объединить их в слиток. Убедитесь, что вы не переработали весь свой запас железа, так как эти два материала &4&lне&r взаимозаменяемы."
+				""
+				"Это может занять некоторое время, но будьте уверены, скоро вы откроете &eболее эффективный способ&r производства кованого железа."
+			]
+			icon: "gtceu:wrought_iron_ingot"
+			id: "563C96885A227C5F"
+			rewards: [{
+				count: 5
+				id: "3CDB383AFEBDB519"
+				item: "gtceu:wrought_iron_ingot"
+				type: "item"
+			}]
+			shape: "rsquare"
+			size: 0.66d
+			subtitle: "Коварное железо"
+			tasks: [{
+				id: "3DAB1D757B3B049D"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "forge:ingots/wrought_iron"
+					}
+				}
+				title: "Слиток кованого железа"
+				type: "item"
+			}]
+			title: "Лучше, чем железо"
+			x: 0.75d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1ECBA1CBFFB9F625"]
+			description: [
+				"Итак, вот ваш первый &oнастоящий&r инструмент из &aGregTech&r. Первый из &dмногих&r."
+				""
+				"Инструменты GT можно делать из множества разных материалов. При использовании в рецептах они &bне расходуются&r, а лишь теряют прочность. Начать стоит с железного инструмента, но вы можете выбрать и кованое железо, если уже выполнили тот квест."
+				""
+				"&9&lКувалда&f:&r Инструмент для крафта, который встречается во многих ранних рецептах. Его вторичная функция — отключать звук механизмов, если &mшлёпнуть&r нажать по ним правой кнопкой мыши."
+				""
+				"К слову, все инструменты &aGregTech&r можно чинить на наковальне с помощью того же материала, из которого они сделаны, как и ванильные. Если вам не хватает опыта, то теперь &eпузырьки с опытом&r можно создавать."
+			]
+			id: "7DEB73FD649BDFB6"
+			rewards: [{
+				id: "6C50A2A3D43D3FEE"
+				item: "gtceu:iron_plate"
+				random_bonus: 2
+				type: "item"
+			}]
+			shape: "square"
+			size: 0.75d
+			subtitle: "Ваш первый инструмент из GT!"
+			tasks: [{
+				icon: {
+					Count: 1
+					id: "gtceu:steel_hammer"
+					tag: {
+						Damage: 0
+						GT.Tool: {
+							Damage: 0
+						}
+					}
+				}
+				id: "1A4DDB914D7D2F3C"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "forge:tools/hammers"
+					}
+				}
+				title: "Любая кувалда!"
+				type: "item"
+			}]
+			title: "СТОП! Время кувалды!"
+			x: 2.25d
+			y: -3.0d
+		}
+		{
+			dependencies: ["2001CB4968D3E0A2"]
+			description: [
+				"Этот молот не совсем такой, как те, что вы будете использовать для крафта. На самом деле он работает как &dкирка 3x3&r!"
+				""
+				"Если вы знакомы с &a&lTinker's Construct&r, он ведёт себя &eпохожим образом&r, как и молоты из того мода."
+				""
+				"Щёлкните Shift+ПКМ, держа шахтёрский молот в руке, чтобы настроить область действия."
+				""
+				"&bИспользуйте&r эти молоты с умом! Они помогут вам выкопать целую жилу за &6рекордно короткое время&r."
+				""
+				"&eПримечание:&r Любой квест с инструментами GregTech можно выполнить с инструментами, созданными из любого материала, а не только из того, что показан."
+			]
+			icon: {
+				Count: 1
+				id: "gtceu:steel_mining_hammer"
+				tag: {
+					Damage: 0
+					GT.Tool: {
+						Damage: 0
+					}
+				}
+			}
+			id: "4A365A7CC9E374F9"
+			shape: "rsquare"
+			size: 0.66d
+			subtitle: "Добыча стала эффективной"
+			tasks: [{
+				icon: {
+					Count: 1
+					id: "gtceu:steel_mining_hammer"
+					tag: {
+						Damage: 0
+						GT.Tool: {
+							Damage: 0
+						}
+					}
+				}
+				id: "4F372C393ADC6CE2"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "forge:tools/mining_hammers"
+					}
+				}
+				title: "Подойдёт любой шахтёрский молот."
+				type: "item"
+			}]
+			title: "Молот вниз!"
+			x: 2.25d
+			y: -4.5d
+		}
+		{
+			dependencies: ["0EAF2C5B5EB755C5"]
+			description: [
+				"В реальном мире железо встречается не &oтолько&r в виде чистой железной руды. Его находят в &aразличных&r &eоксидных формах&r или &eминералах&r."
+				""
+				"Вам стоит пойти и собрать довольно много железа, потому что очень скоро оно понадобится вам в &9огромных количествах&r. Если у вас возникли трудности с его поиском, вкладка квестов &a«Генерация руды»&r содержит много информации о &eрудных жилах&r. Также можно заглянуть во вкладку «Информация о рудных жилах» в &2EMI&r."
+				""
+				"Любую из запрашиваемых нами необработанных руд можно напрямую переплавить в железо. Это означает, что железо можно получить из &dчетырёх разных жил&r."
+				""
+				"И последнее: «Удача» &cне работает&r на рудах GregTech, &7к сожалению&r."
+				"{@pagebreak}"
+				"Хотя в &bмодифицированном Майнкрафте&r принято копить руду до открытия какого-либо &aумножения ресурсов&r, пока не беспокойтесь об её обработке. Прямая переплавка остаётся самым эффективным методом ещё долгое, &oочень долгое&r время, учитывая, как легко добыть много руды за один &eпоход в шахту&r."
+				""
+				"Соберите &l&cлюбую&r из запрошенных &dруд&r, чтобы завершить этот квест!"
+			]
+			icon: "minecraft:iron_ingot"
+			id: "1ECBA1CBFFB9F625"
+			rewards: [{
+				count: 32
+				id: "6A8A7B57C7372740"
+				item: "gtceu:raw_magnetite"
+				type: "item"
+			}]
+			size: 0.75d
+			subtitle: "Не иронично ли... как думаешь?"
+			tasks: [{
+				id: "063705687ED657F5"
+				item: {
+					Count: 1
+					id: "itemfilters:or"
+					tag: {
+						items: [
+							{
+								Count: 1b
+								id: "minecraft:raw_iron"
+							}
+							{
+								Count: 1b
+								id: "gtceu:raw_yellow_limonite"
+							}
+							{
+								Count: 1b
+								id: "gtceu:raw_magnetite"
+							}
+							{
+								Count: 1b
+								id: "gtceu:raw_basaltic_mineral_sand"
+							}
+							{
+								Count: 1b
+								id: "gtceu:raw_granitic_mineral_sand"
+							}
+							{
+								Count: 1b
+								id: "gtceu:raw_pyrite"
+							}
+							{
+								Count: 1b
+								id: "gtceu:raw_goethite"
+							}
+							{
+								Count: 1b
+								id: "gtceu:raw_hematite"
+							}
+						]
+					}
+				}
+				title: "Железосодержащие руды"
+				type: "item"
+			}]
+			title: "Железо, железо и ещё раз железо!"
+			x: 0.75d
+			y: -3.0d
+		}
+		{
+			dependencies: ["7DEB73FD649BDFB6"]
+			description: [
+				"Для дальнейшего продвижения потребуются и другие инструменты GregTech — вот те, на которые стоит обратить внимание."
+				""
+				"&9&lКлюч:&r Инструмент для крафта, а также правильный инструмент для работы с механизмами GregTech... идеально, если вы считаете использование кирок неэтичным. Он также может служить &6ключом для других модов&r. Щелчок правой кнопкой мыши позволяет настроить сторону вывода у механизмов GregTech, а Shift+ПКМ поворачивает их."
+				""
+				"&9&lНапильник:&r Инструмент для крафта... и всё. Ура!"
+				""
+				"&9&lЦиркулярная пила:&r Ещё один инструмент для крафта. Если бы мы были злее, мы бы заставили вас использовать её, чтобы получить 4 доски и 4 палки из соответствующих рецептов. Тем не менее, вы всё ещё можете использовать её, чтобы получить &a6 досок с одного бревна&r, если хотите."
+				"{@pagebreak}"
+				"&eПримечание:&r Любой квест с инструментами GregTech можно выполнить с инструментом, созданным из любого материала, а не только из того, что показан."
+			]
+			icon: {
+				Count: 1
+				id: "gtceu:iron_wrench"
+				tag: {
+					Damage: 0
+					GT.Tool: {
+						Damage: 0
+					}
+				}
+			}
+			id: "2001CB4968D3E0A2"
+			shape: "square"
+			size: 0.75d
+			tasks: [
+				{
+					id: "54E092F42DA65B86"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "forge:tools/wrenches"
+						}
+					}
+					title: "Любой ключ!"
+					type: "item"
+				}
+				{
+					id: "4D6B7E2B4C8E5747"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "forge:tools/files"
+						}
+					}
+					title: "Любой напильник!"
+					type: "item"
+				}
+				{
+					id: "23D6CF49FC7E82A9"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "forge:tools/saws"
+						}
+					}
+					title: "Любая циркулярная пила!"
+					type: "item"
+				}
+			]
+			title: "Важные инструменты"
+			x: 3.75d
+			y: -3.0d
+		}
+		{
+			dependencies: ["2001CB4968D3E0A2"]
+			description: [
+				"Ещё инструменты — они не критически важны прямо сейчас, но в какой-то момент вам придётся их сделать."
+				""
+				"&9&lОтвёртка:&r Инструмент для крафта. Используется для особой настройки механизмов и их крышек."
+				""
+				"&9&lКусачки:&r Инструмент для крафта. Они понадобятся вам, если вы захотите настроить соединения проводов. Щелчок правой кнопкой мыши по проводам включает или отключает соединение с другими блоками."
+				""
+				"&9&lСтупа:&r Инструмент для крафта, используется для измельчения различных вещей в порошок."
+				""
+				"&9&lНож:&r Довольно посредственное оружие, лучше подходит в качестве — &oвы угадали&r — инструмента для крафта!"
+				""
+				"&9&lКиянка:&r Инструмент для включения/выключения работы механизма простым щелчком правой кнопкой мыши."
+				"{@pagebreak}"
+				"Есть ещё пара довольно специфических инструментов, которые заслуживают упоминания."
+				""
+				"&9&lМонтировка:&r Полезный инструмент, который может снимать крышки с механизмов &aGregTech&r щелчком правой кнопкой мыши по нужной стороне."
+				""
+				"&9&lКоса:&r Мощный сельскохозяйственный инструмент, который может автоматически пересаживать ваши культуры на большой площади. А ещё это на удивление хорошее оружие!"
+				""
+				"&9&lВантуз:&r Инструмент для прочистки застрявших жидкостей в механизмах &aGregTech&r."
+				""
+				"&9&lТесак:&r Оружие, которое уже зачаровано на &6Добычу III&r. Возможно, вы захотите использовать его для сбора кожи и еды."
+				"{@pagebreak}"
+				"&e&lПримечание:&r Награда за этот квест — &3дамасская сталь&r. Это редкий материал, который можно найти только в сокровищницах Верхнего мира. Он намного превосходит материалы, которые у вас есть сейчас, так что обязательно используйте его."
+			]
+			icon: {
+				Count: 1
+				id: "gtceu:iron_screwdriver"
+				tag: {
+					Damage: 0
+					GT.Tool: {
+						Damage: 0
+					}
+				}
+			}
+			id: "5C3501DD3B4788FA"
+			rewards: [{
+				count: 16
+				id: "433F0ED89B586383"
+				item: "gtceu:damascus_steel_ingot"
+				type: "item"
+			}]
+			size: 0.75d
+			tasks: [
+				{
+					id: "4055931FAD6A5087"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "forge:tools/screwdrivers"
+						}
+					}
+					title: "Любая отвёртка!"
+					type: "item"
+				}
+				{
+					id: "0CB546DCA11BB335"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "forge:tools/wire_cutters"
+						}
+					}
+					title: "Любые кусачки!"
+					type: "item"
+				}
+				{
+					id: "4DF1C23D7DD1FAD6"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "forge:tools/mortars"
+						}
+					}
+					title: "Любая ступа!"
+					type: "item"
+				}
+				{
+					id: "397DD831CA0665E7"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "forge:tools/knives"
+						}
+					}
+					title: "Любой нож!"
+					type: "item"
+				}
+				{
+					id: "1BFE642ED0595A93"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "forge:tools/mallets"
+						}
+					}
+					title: "Любая киянка!"
+					type: "item"
+				}
+			]
+			title: "Ещё больше инструментов"
+			x: 5.25d
+			y: -3.0d
+		}
+		{
+			dependencies: ["2001CB4968D3E0A2"]
+			description: [
+				"&e&lКоксовая печь&r, скорее всего, станет вашим первым мультиблоком из &aGregTech&r. Поздравляем!"
+				""
+				"Она используется для производства &aкоксового угля&r из &eугля&r или &aдревесного угля&r из &eдерева&r, а также &dкреозота&r в качестве &3дополнительного&r продукта."
+				""
+				"Загляните во вкладку &6«Предпросмотр мультиблока»&r в EMI (нажмите &dU&r, наведя курсор на контроллер любого мультиблока!), чтобы увидеть схему постройки."
+				"{@pagebreak}"
+				"&9Примечание:&r &lЛюбой&r кирпичный блок можно заменить &3люком коксовой печи&r. У вас может быть до пяти таких люков."
+				""
+				"Люк позволяет автоматизировать процесс — он будет &dавтоматически выгружать&r как жидкости, так и предметы! Он также работает и на ввод в коксовую печь (можно использовать воронки)."
+				""
+				"Если коксовая печь полностью заполнится &eкреозотом&r, который вы не используете, сломайте и снова поставьте блок коксовой печи. &3Автоматическое удаление жидкостей&r станет доступно позже в игре."
+				""
+				"&lСовет:&r Ведро креозота может переплавить в печи &c32&r предмета! Используйте это по полной, чтобы перестать сжигать доски."
+				"{@pagebreak}"
+				"&l&3История:&r&o Концепция мультиблоков — это классика модифицированного Майнкрафта. Вспомните ядерный реактор из IC2 или коксовую печь из Railcraft — в своё время это была настоящая революция!&r"
+			]
+			icon: "gtceu:coke_oven"
+			id: "4946FC5BCA4CCA88"
+			min_required_dependencies: 1
+			rewards: [{
+				id: "60891A0DEF29E9A1"
+				item: "gtceu:exquisite_coke_gem"
+				random_bonus: 2
+				type: "item"
+			}]
+			shape: "gear"
+			size: 1.2d
+			subtitle: "Ваш первый большой проект...\\nнадеюсь"
+			tasks: [{
+				id: "3545479A7C09CDFC"
+				item: "gtceu:coke_oven"
+				type: "item"
+			}]
+			title: "Коксовая печь"
+			x: 5.25d
+			y: -4.5d
+		}
+		{
+			dependencies: ["2001CB4968D3E0A2"]
+			description: [
+				"Больше ресурсов — это всегда хорошо. Вы приближаетесь к &6эпохе пара&r. Медь и олово требуются во многих механизмах &6паровой эпохи&r, так что проверьте вкладку руд, чтобы узнать, в каких жилах их можно найти, и отправляйтесь копать!"
+				""
+				"Если разные названия руд вас &bсбивают с толку&r, вы можете с первого взгляда определить, какие элементы содержит руда, прочитав &dмолекулярную формулу&r в её подсказке. Медь — это &oCu&r, олово — &oSn&r, железо — &oFe&r, а для остальных можно свериться с &3таблицей Менделеева&r. Пора освежить знания по химии — они вам понадобятся &lпозже&r."
+				""
+				"Этот квест можно выполнить с &9любым из этих металлов&r, так что в качестве награды вы можете взять тот, которого вам не хватает. Обязательно найдите источник обоих металлов в ближайшее время, так как &a&oодин&r&a медно-оловянный сплав&r понадобится, чтобы пройти через &6эпоху пара&r."
+			]
+			icon: "minecraft:copper_ingot"
+			id: "45969FFBF88F4FBB"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2C28FA1A5275D24E"
+				table_id: 1702176335602373230L
+				type: "choice"
+			}]
+			size: 0.75d
+			subtitle: "Соберите ещё ресурсов!"
+			tasks: [{
+				count: 32L
+				id: "616556ECE4DB6103"
+				item: {
+					Count: 32
+					id: "itemfilters:or"
+					tag: {
+						items: [
+							{
+								Count: 1b
+								id: "minecraft:copper_ingot"
+							}
+							{
+								Count: 1b
+								id: "gtceu:tin_ingot"
+							}
+						]
+					}
+				}
+				title: "32 меди или олова"
+				type: "item"
+			}]
+			title: "Вперёд, в бронзовый век!"
+			x: 3.75d
+			y: -1.5d
+		}
+		{
+			dependencies: ["45969FFBF88F4FBB"]
+			description: [
+				"&6Бронза&r — это &2сплав&r меди и олова. Измельчите 3 части меди и 1 часть олова в порошок, затем смешайте и переплавьте их. Если вы не понимаете, как это сделать, загляните в квест &o«&dЕщё больше инструментов&r&o»&r."
+				""
+				"Не тратьте весь свой запас меди и олова на бронзу прямо сейчас! Скоро вы сможете получать бронзу по более выгодному соотношению."
+				""
+				"&6&lДальнейшее развитие продолжается в главе «Эпоха пара».&r"
+				"{@pagebreak}"
+				"&l&3История:&r&o В реальной жизни соотношение меди к олову в бронзе ближе к 7:1. Здесь (как и в большинстве модификаций для Майнкрафта) это &4не так&f ради игрового баланса. Есть много подобных вещей, которые пришлось изменить — &eникакого реализма&f."
+			]
+			icon: "gtceu:bronze_ingot"
+			id: "315DBB3B23F95E0D"
+			rewards: [{
+				count: 32
+				id: "5F229B651404DF0E"
+				item: "minecraft:clay_ball"
+				type: "item"
+			}]
+			shape: "gear"
+			size: 1.2d
+			subtitle: "Первый сплав человечества — и ваш тоже!"
+			tasks: [{
+				count: 24L
+				id: "39AEA2923971A2B5"
+				item: "gtceu:bronze_ingot"
+				type: "item"
+			}]
+			title: "Бронзовый век? Нет, &6эпоха пара&r!"
+			x: 5.25d
+			y: -1.5d
+		}
+		{
+			dependencies: ["7DEB73FD649BDFB6"]
+			description: [
+				"Рецепт ведра был &d&lизменён.&r Теперь для него требуются пластины — &oу-ху&r."
+				""
+				"Пластины используются в &aGregTech&r абсолютно &bвезде&r. Соединив два слитка с вашей новой &9кувалдой&r на верстаке, вы получите пластину. Это соотношение довольно &cзатратное&r, но позже появятся более выгодные рецепты."
+				""
+				"В качестве награды возьмите эту &6деревянную бочку&r, полную &bводы&r. Хм... странная награда, не так ли? Мы просто хотели показать вам, что все резервуары в &aGTCEu&r можно переносить."
+			]
+			icon: "minecraft:bucket"
+			id: "592BD683A48C2AA2"
+			rewards: [{
+				id: "68D4ECFA9AD5349A"
+				item: {
+					Count: 1
+					id: "gtceu:wood_drum"
+					tag: {
+						Fluid: {
+							Amount: 16000L
+							FluidName: "minecraft:water"
+						}
+					}
+				}
+				type: "item"
+			}]
+			shape: "rsquare"
+			size: 0.66d
+			subtitle: "#реализм"
+			tasks: [{
+				id: "5DD165E4EB34C022"
+				item: "minecraft:bucket"
+				type: "item"
+			}]
+			title: "Грег наносит удар"
+			x: 2.25d
+			y: -1.5d
+		}
+		{
+			dependencies: ["0EAF2C5B5EB755C5"]
+			description: [
+				"Ладно, мы были достаточно щедры, чтобы оставить соотношение дерева к доскам &cнетронутым&r, но это GregTech — переплавка в древесный уголь в печи &4&lневозможна&r. Вам придётся сделать &d&lкоксовую печь&r, чтобы заполучить в свои грязные ручонки немного &6древесного угля&r."
+				""
+				"Доски всё ещё довольно хороши в качестве &6топлива для печи&r, особенно учитывая, что вы получаете &l&3четыре&r штуки с одного бревна."
+				""
+				"Если вам это не нравится, обычно вы могли бы &bвернуть&r ванильное поведение в конфигурации &aGTCEu&r, но эта опция сейчас не работает. Чтобы &eотменить&r это усложнение, вы можете удалить скрипт «charcoal.js» в папке &bkubejs/server_scripts&r!"
+			]
+			icon: "minecraft:charcoal"
+			id: "36DD94945D5B4A80"
+			rewards: [{
+				count: 16
+				id: "5408859E43668198"
+				item: "minecraft:coal"
+				type: "item"
+			}]
+			shape: "rsquare"
+			size: 0.66d
+			subtitle: "Не здесь!"
+			tasks: [{
+				count: 48L
+				id: "3DF01E4FACBB1D53"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "minecraft:logs"
+					}
+				}
+				title: "Мы требуем больше брёвен."
+				type: "item"
+			}]
+			title: "Древесный уголь?"
+			x: 0.75d
+			y: -1.5d
+		}
+		{
+			dependencies: ["45969FFBF88F4FBB"]
+			description: [
+				"В этой &bлёгкой&r сборке мы включили достаточно улучшений для комфортной игры, чтобы &o(надеемся)&r удовлетворить ваши потребности, и сборка &aвполне играбельна&r как есть."
+				""
+				"&dStorage Drawers&r и &dApplied Energistics 2&r здесь, чтобы помочь с &eхранением&r и &6логистикой&r. Их рецепты были изменены, чтобы соответствовать прогрессии, но, надеемся, вам не придётся играть 50 часов, чтобы сделать свой первый &5молекулярный сборщик&r. Есть также несколько других модов, которые могут предложить &aполезные улучшения&r."
+				"{@pagebreak}"
+				"Но, может быть, вам нужно... &oчто-то большее&r?"
+				""
+				"Если вы играете в одиночку, не стесняйтесь &aдобавлять моды&r в свою сборку. Ещё немного &bулучшений&r не помешает... больше &3технических модов&r утолит ваш голод... может быть, даже какие-нибудь &5магические моды&r, только не добавляйте &eProjectE&r. Обещаете?"
+				""
+				"В версии &aGregtech: CEu&r для 1.12.2 было несколько дополнений для &aGregTech&r, которые, возможно, будут портированы на 1.20.1 в будущем. Будьте уверены, что эта сборка сделает всё &dвозможное&r, чтобы поддержать их, если они появятся на этой версии!"
+			]
+			icon: "minecraft:structure_void"
+			id: "1283B4D7B5D82193"
+			rewards: [{
+				id: "460EC827273306A5"
+				item: "storagedrawers:quantify_key"
+				type: "item"
+			}]
+			shape: "rsquare"
+			size: 0.66d
+			subtitle: "Щас установлю DecoCraft"
+			tasks: [{
+				id: "70C69E5432F6C3BE"
+				title: "Я принимаю на себя ответственность за любые конфликты модов ;)"
+				type: "checkmark"
+			}]
+			title: "Больше модов?"
+			x: 2.25d
+			y: 0.0d
+		}
+		{
+			dependencies: ["45969FFBF88F4FBB"]
+			description: [
+				"Не волнуйтесь, эти крафты действительно полезны — вам потребуется сделать ещё &eсотни&r таких компонентов. Полезно вырабатывать привычку с самого начала."
+				""
+				"В целом, разумно привыкнуть к идее &o«&bмассового крафта&r&o»&r: если вам нужна 1 пластина, попробуйте сделать 8, и так далее. Это означает, что у вас будет много &dпромежуточных деталей&r, готовых для будущих рецептов. Может показаться неразумным создавать &aстаки стержней&r или &aвинтов&r на таком раннем этапе, но они всегда найдут применение, избавляя вас от множества мелких крафтов в будущем."
+				""
+				"Если вам нужны &6ещё какие-то&r убеждения, просто взгляните на &dнаграды&r за этот квест."
+			]
+			icon: "minecraft:bone_meal"
+			id: "49A04E63F40D65C0"
+			rewards: [
+				{
+					count: 64
+					id: "6292C644EE1ACA59"
+					item: "minecraft:bone_meal"
+					type: "item"
+				}
+				{
+					count: 12
+					id: "380C42204033B5C4"
+					item: "minecraft:potato"
+					type: "item"
+				}
+				{
+					count: 128
+					id: "725FA988559A2A06"
+					item: "minecraft:sand"
+					type: "item"
+				}
+				{
+					id: "650805CC3324B1A2"
+					item: {
+						Count: 1
+						id: "gtceu:iron_shovel"
+						tag: {
+							Damage: 0
+							GT.Tool: {
+								Damage: 0
+							}
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "2B1124C773D1E30F"
+					item: {
+						Count: 1
+						id: "gtceu:iron_axe"
+						tag: {
+							DisallowContainerItem: 0b
+							GT.Behaviours: {
+								DisableShields: 1b
+								TreeFelling: 1b
+							}
+							GT.Tool: {
+								Damage: 0
+								HarvestLevel: 2
+								MaxDamage: 255
+								ToolSpeed: 4.0f
+							}
+							HideFlags: 2
+						}
+					}
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			size: 0.66d
+			subtitle: "Напрягите свой талант микро-крафтера!"
+			tasks: [
+				{
+					count: 16L
+					id: "36052E42DE641787"
+					item: "gtceu:iron_bolt"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "63F1C7989ADF097F"
+					item: "gtceu:iron_plate"
+					type: "item"
+				}
+			]
+			title: "Небольшая проверка на прочность"
+			x: 3.75d
+			y: 0.0d
+		}
+		{
+			dependencies: ["45969FFBF88F4FBB"]
+			description: [
+				"Железо, медь и олово не продвинут вас слишком далеко. &4Редстоун&r и &bалмазы&r будут время от времени требоваться в &6эпоху пара&r, а никель, свинец и серебро тоже не помешают. Всё это пригодится &aуже скоро&r."
+				""
+				"&o&8Загляните во вкладку руд, если у вас проблемы с поиском этих материалов!&r"
+			]
+			icon: "gtceu:silver_ingot"
+			id: "62212F2B51AC779E"
+			rewards: [
+				{
+					count: 128
+					id: "2C6F42288FF9B7DA"
+					item: "minecraft:sand"
+					type: "item"
+				}
+				{
+					count: 128
+					id: "5242721C19BCC092"
+					item: "minecraft:clay_ball"
+					type: "item"
+				}
+				{
+					count: 64
+					id: "04BE5FBBF9402D5D"
+					item: "minecraft:redstone"
+					type: "item"
+				}
+				{
+					count: 24
+					id: "2D409B8436727D1C"
+					item: "gtceu:nickel_ingot"
+					type: "item"
+				}
+				{
+					count: 24
+					id: "35EE3F4BAAE41AC3"
+					item: "gtceu:lead_ingot"
+					type: "item"
+				}
+				{
+					count: 24
+					id: "70008D5488014AF1"
+					item: "gtceu:silver_ingot"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "29963CB493F50CC0"
+					item: "minecraft:diamond"
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			size: 0.66d
+			subtitle: "Иногда нужно быть неэффективным... чтобы быть эффективным!"
+			tasks: [
+				{
+					count: 64L
+					id: "37A7D2DE2F82E529"
+					item: "minecraft:redstone"
+					type: "item"
+				}
+				{
+					count: 24L
+					id: "68684E4712C05221"
+					item: "gtceu:nickel_ingot"
+					type: "item"
+				}
+				{
+					count: 24L
+					id: "59AA0604B02D17EF"
+					item: "gtceu:lead_ingot"
+					type: "item"
+				}
+				{
+					count: 24L
+					id: "0384FDE2E9B1414F"
+					item: "gtceu:silver_ingot"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "46C1361E3C1678C4"
+					item: "minecraft:diamond"
+					type: "item"
+				}
+			]
+			title: "Ранние инвестиции"
+			x: 5.25d
+			y: 0.0d
+		}
+		{
+			description: [
+				"Обязательно &aвнимательно&r прочтите &lэтот&r квест — он содержит &dважную информацию&r, которая будет актуальна на протяжении всего вашего прохождения."
+				""
+				"Информационные квесты, подобные этому, будут появляться в главе, где они открываются. Вы также можете заглянуть во вкладку &b«Руководства и прочее»&r, если чувствуете, что что-то забыли."
+				""
+				"Структура квестов призвана провести вас через все основные этапы развития в &aGregTech&r. Каждый квест так или иначе будет &2полезен&r — если что-то на 100% необязательно, мы об этом упомянем, так что не бойтесь упустить что-то важное."
+				"{@pagebreak}"
+				"Нет никаких недостатков в игре на &dмирной&r сложности — на самом деле, мы настоятельно рекомендуем так и делать, так как враждебные мобы приносят мало пользы. Не стесняйтесь также использовать &o/keepInventory&r, &o/sethome&r и телепортацию через миникарту, как вам будет угодно."
+				""
+				"Хотя мы не будем навязывать вам эти настройки, мы &4не&r ставили целью этой сборки создать суровый опыт &eвыживания&r, а скорее помочь вам изучить все тонкости &aGregTech CEu&r."
+				"{@pagebreak}"
+				"Наконец, полезно быть &lпродвинутым&r пользователем &eEMI.&r Предметы из &aGregTech&r часто имеют несколько рецептов, поэтому никогда не думайте, что первый рецепт, который показывает &eEMI&r, — самый эффективный. «Профессиональное» использование &eEMI&r включает &bраспознавание закономерностей&r в автоматически сгенерированных рецептах (например, все предметы, связанные с железом, &6дробятся&r в железную пыль)."
+				""
+				"Когда появятся сложные рецепты — и не будем приукрашивать, &aGTCEu&r может пугать — мы обязательно направим вас по более &5эффективным путям&r. Однако мы призываем вас экспериментировать самостоятельно. Ведь неинтересно просто бездумно следовать книге квестов, верно?"
+			]
+			icon: "ftbquests:book"
+			id: "13E9DF7E980CFC5B"
+			shape: "circle"
+			size: 0.75d
+			subtitle: "Прочтите это, а потом прочтите ещё раз!"
+			tasks: [{
+				id: "04CC2E592A648F06"
+				title: "Я прочитал эту страницу несколько раз"
+				type: "checkmark"
+			}]
+			title: "Важная информация"
+			x: -2.25d
+			y: -1.5d
+		}
+		{
+			dependencies: ["2001CB4968D3E0A2"]
+			description: [
+				"Крафт может быстро &eутомить&r. Как насчёт того, чтобы использовать вашу &2новую циркулярную пилу&r и сделать этот стол для крафта?"
+				""
+				"Он позволяет создавать предметы из соседних инвентарей, что делает классический микрокрафтинг в &aGregTech&r гораздо менее &4нудным&r."
+				""
+				"Распилите стол ещё раз, чтобы получить более низкую версию в виде плиты."
+			]
+			icon: "craftingstation:crafting_station"
+			id: "411AB552514EA14C"
+			shape: "rsquare"
+			size: 0.66d
+			subtitle: "Нет, Tinker's в этой сборке нет"
+			tasks: [{
+				id: "30D40010C8E6E115"
+				item: "craftingstation:crafting_station"
+				type: "item"
+			}]
+			title: "Напольник"
+			x: 3.75d
+			y: -4.5d
+		}
+		{
+			description: [
+				"В этой обновлённой сборке появился новый раздел &d«Руководства и прочее»&r. Информация в нём доступна в любое время, но, когда она станет актуальной, мы &6направим вас туда&r для лёгкого чтения."
+				""
+				"Информация внутри может вас заинтересовать, если вы хотите &aглубже понять&r некоторые механики &bGTCEu&r — а в некоторых случаях она абсолютно незаменима."
+				""
+				"Квесты, открывающие узел с обучением, будут иметь &6оранжевое примечание&r внизу описания."
+				""
+				"Приступайте к чтению!"
+			]
+			icon: "minecraft:lectern"
+			id: "008ABF78E56209F7"
+			shape: "circle"
+			size: 0.75d
+			subtitle: "Советы и хитрости для вашего процветания"
+			tasks: [{
+				id: "382566FB9E8CFE29"
+				title: "Хорошо, я всё понял"
+				type: "checkmark"
+			}]
+			title: "Всё по полочкам"
+			x: -0.75d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0EAF2C5B5EB755C5"]
+			description: [
+				"Каучуковые деревья можно найти в биомах &aлеса&r, &2джунглей&r или &aболота&r."
+				""
+				"При разрушении каучуковых брёвен выпадает &6резина&r, которая будет важна в дальнейшем."
+				""
+				"Сами брёвна также дают &dполезные ресурсы&r при дальнейшей обработке."
+			]
+			id: "5193DD03C0742548"
+			rewards: [{
+				id: "4D70B6467A188FDD"
+				item: "gtceu:sticky_resin"
+				random_bonus: 3
+				type: "item"
+			}]
+			shape: "rsquare"
+			size: 0.66d
+			subtitle: "Нет, это не IC2"
+			tasks: [{
+				count: 8L
+				id: "76851CD51E99CA38"
+				item: "gtceu:rubber_sapling"
+				type: "item"
+			}]
+			title: "В тени каучукового дерева"
+			x: 0.75d
+			y: -4.5d
+		}
+		{
+			description: [
+				"Думаете, эта сборка &aслишком простая&r? Хотите уникальных впечатлений, в которые можно погрузиться с головой?"
+				""
+				"В этом квесте мы собрали несколько рекомендаций в духе GTCEu Modern."
+				"{@pagebreak}"
+				"&lMonifactory&r"
+				"&dMonifactory&r — это сборка для 1.20.1, основанная на &eNomifactory CEu&r (которая была на 1.12.2!). Она призвана оптимизировать и упростить ранние этапы GregTech, вплетая другие технические моды в развитие GTCEu Modern. В ней также есть &2сложный&r и &aэкспертный&r режимы для любителей испытаний!"
+				""
+				"В своём текущем состоянии сборка находится на пороге глобального обновления 0.13. Любые миры, достигшие &cвысокого напряжения (HV)&r или выше, скорее всего, потребуют нового старта."
+				"{@pagebreak}"
+				"&lCosmic Frontiers&r"
+				"- &7Ghostipedia и др."
+				""
+				"&dCosmic Frontiers&r — это сборка для 1.20.1 с игровым процессом &bнемного сложнее&r, чем в этой сборке, и с акцентом на взаимодействие многих модов с GTCEu Modern. Вы будете исследовать звёзды над головой и путешествовать в глубины под землёй, проходя через &eхитросплетённую&r прогрессию, которая связывает &7механическое&r и &5мистическое&r."
+				""
+				"В своём текущем состоянии сборка считается &2ранней альфа-версией&r. Тем не менее, прогресс продуман вплоть до &3сверхвысокого напряжения (LuV)&r. Это ни с чем не сравнимый опыт!"
+				"{@pagebreak}"
+				"&lAll the Mods: Gravitas 2"
+				"- &7ATMTeam"
+				""
+				"Начиная с &6примитивных технологий каменного века&r, создавая инструменты вручную и собирая еду, вам предстоит пройти через эпохи, охватывающие множество &bклассических и новых&r модов. Всё это гармонично дополняется такими модами, как TerraFirmaCraft, Create New Age, Stargate Journey и &8(очевидно)&r GregTech."
+				""
+				"Вы пройдёте путь от &2примитивного начала&r, разбивая камни друг о друга, до расщепления атомов, чтобы вскоре &dобеспечить энергией свои путешествия&r к звёздам и за их пределы!"
+				"{@pagebreak}"
+				"&lStar Technology"
+				"- &7trulyno"
+				""
+				"&6Star Technology&r — это более расслабленная &dскайблок-сборка&r на основе GregTech, где вы играете за учёного, застрявшего в &bальтернативном измерении&r после &4катастрофического провала&r эксперимента по межпространственным путешествиям."
+				""
+				"Прогресс в этой сборке проведёт вас далеко за пределы &3максимального напряжения (UHV)&r, с многочисленными уникальными &aЗвёздными вратами&r для создания и даже переработанным в стиле Грега модом Mystical Agriculture."
+				""
+				"И снова, в этой сборке есть сложный режим и пустынный мод (называемый Абидос!)."
+				""
+				"Обратите внимание, что сборка всё ещё находится в &eактивной разработке&r, но вы сможете достичь &o«Классических Звёздных врат»&r, начиная с версии Zeta!"
+			]
+			icon: "minecraft:netherite_upgrade_smithing_template"
+			id: "63DC162144871509"
+			shape: "circle"
+			size: 0.75d
+			tasks: [{
+				id: "3E3D67B53234AD1A"
+				title: "Ого, звучит круто."
+				type: "checkmark"
+			}]
+			title: "Во что ещё можно поиграть?"
+			x: -2.25d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0C690272ED4FB1C3"]
+			description: [
+				"Прогуливаясь по поверхности, вы, возможно, замечали &dкамни&r, лежащие на земле."
+				""
+				"Эти малыши указывают на тип жил, которые находятся под ними. Просто щёлкните по камню правой кнопкой мыши &7(или добудьте его!)&r, чтобы получить соответствующую &aкрошечную кучку пыли&r. Это также добавит жилу на вашу миникарту."
+				"{@pagebreak}"
+				"Теперь вы можете использовать &2EMI&r, чтобы узнать больше о жиле под вашими ногами. Просто нажмите &dU&r на крошечной кучке, которую вы добыли из камня, найдите соответствующую необработанную руду и нажмите &dR&r. Оттуда перейдите к &6схеме рудной жилы&r. На этой странице содержится информация о том, какие &bтипы руд&r генерируются вместе с ней, их &3схемы генерации&r, &eизмерение&r, &dдиапазон высоты (Y)&r и &aвес спавна&r, то есть шанс её появления."
+			]
+			icon: "gtceu:cobalt_indicator"
+			id: "3296B815876C3181"
+			shape: "circle"
+			size: 0.5d
+			subtitle: "Пробуждаем в себе геолога"
+			tasks: [{
+				id: "3C54F075FEE53897"
+				title: "Обожаю геологоразведку!"
+				type: "checkmark"
+			}]
+			title: "Это просто камень какой-то!"
+			x: -2.25d
+			y: -2.25d
+		}
+	]
+	subtitle: ["Добро пожаловать в &6GTCP&r! Рады вас здесь видеть."]
+	title: "Введение"
+}
